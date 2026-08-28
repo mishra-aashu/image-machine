@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Local databases
+*.db
+*.db-journal
+backend/database.db
+
+# Environment variables
+.env
+backend/.env
+
+# Production builds
+dist/
+frontend/dist/
+build/
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
